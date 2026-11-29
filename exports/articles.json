@@ -1,5 +1,93 @@
 [
   {
+    "archive_id": "techtunes-1025858",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025858,
+    "title": "ERP Implementation Cost in Bangladesh: What Drives It",
+    "slug": "web-development-1025858",
+    "language": "en",
+    "excerpt": "Short answer: implementation cost is driven by scope, data quality, training, customisation and hosting, not by the licence alone. Start with one module, clean your data first and budget separately for training and changes, and the final bill stays close to the plan. The quote...",
+    "published_at": "2026-11-28T02:35:00+00:00",
+    "modified_at": "2026-11-28T02:38:00+00:00",
+    "original_url": "https://www.techtunes.io/web-development/tune-id/1025858",
+    "author": "মোহাম্মদ জাকির হোসেন",
+    "author_slug": "reckontech",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_b2349109a31fec0c6b0e21ee5d758498-640x360.webp",
+    "markdown_path": "articles/techtunes/english/2026/web-development-1025858.md",
+    "content_hash": "0b7645f9b2d023027671ca6c2feb2ff6233f1e6951fd107dc69679de7f42fab2"
+  },
+  {
+    "archive_id": "techtunes-1025852",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025852,
+    "title": "মাস শেষে বেতনের টাকা কোথায় খরচ হয় হিসাব থাকে না? ব্যবহার করুন একদম ফ্রি ডিজিটাল বাজেট অ্যাপ — Orbital Wealth Vault!",
+    "slug": "web-development-1025852",
+    "language": "bn",
+    "excerpt": "আসসালামু আলাইকুম। কেমন আছেন সবাই? আমাদের অনেকেরই একটি কমন সমস্যা হলো—মাসের শুরুতে বেতন বা হাতখরচের টাকা পাওয়ার পর কয়েক দিনের মধ্যেই টাকা শেষ হয়ে যায়, কিন্তু কোথায় কত টাকা খরচ হলো তার সঠিক হিসাব খুঁজে পাওয়া যায় না। খাতা-কলমে প্রতিদিন হিসাব লেখা ঝামেলার, আবার জটিল এক্সেল শিটও সব...",
+    "published_at": "2026-11-27T20:59:00+00:00",
+    "modified_at": "2026-11-27T21:06:00+00:00",
+    "original_url": "https://www.techtunes.io/web-development/tune-id/1025852",
+    "author": "মোহাম্মদ ফারুক",
+    "author_slug": "bdratulahmed",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_bfdb2f88e92fe2285f197db292f8afec-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2026/web-development-1025852.md",
+    "content_hash": "32e2fca8565c3375b5c65bc7603521a4a6eeaeb59472888c83644d4822477684"
+  },
+  {
+    "archive_id": "techtunes-1025851",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025851,
+    "title": "ফেসবুক পেজ মনিটাইজেশন ২০২৬: বাংলাদেশ থেকে কোনটা চালু করা যায়, কোনটা যায় না",
+    "slug": "facebook-1025851",
+    "language": "bn",
+    "excerpt": "বাংলাদেশ থেকে ফেসবুক স্টার চালু করা যায়। কনটেন্ট মনিটাইজেশন পেতে Meta-র আমন্ত্রণ লাগে। আর সাবস্ক্রিপশনের দেশের তালিকায় বাংলাদেশ নেই। পুরোনো টিউটোরিয়ালে ইন-স্ট্রিম বিজ্ঞাপণ, রিলসের বিজ্ঞাপণ বা পারফরম্যান্স বোনাসের শর্ত দেখলে তারিখটা খেয়াল করুন, কারণ তিনটিই ২০২৫ সালের আগস্টে...",
+    "published_at": "2026-11-27T17:04:00+00:00",
+    "modified_at": "2026-11-27T17:04:00+00:00",
+    "original_url": "https://www.techtunes.io/facebook/tune-id/1025851",
+    "author": "Arif Rahman",
+    "author_slug": "arif-rahman-dhaka",
+    "categories": [
+      "ফেসবুক"
+    ],
+    "tags": [],
+    "featured_image": "",
+    "markdown_path": "articles/techtunes/bangla/2026/facebook-1025851.md",
+    "content_hash": "f1b072b63a8a99b61dc07858107a1da34a60d6cd642714e35cd9990622941acf"
+  },
+  {
+    "archive_id": "techtunes-1025848",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025848,
+    "title": "ট্রেনের অবস্থান জানার উপায় – মোবাইলেই দেখুন ট্রেন কোথায় আছে",
+    "slug": "tutorial-1025848",
+    "language": "bn",
+    "excerpt": "বাংলাদেশে প্রতিদিন হাজার হাজার মানুষ যাতায়াতের জন্য ট্রেন ব্যবহার করেন। বিশেষ করে ঈদ, ছুটির দিন কিংবা বিশেষ কোনো উৎসবের সময় ট্রেনে যাত্রীদের চাপ অনেক বেড়ে যায়। এমন পরিস্থিতিতে নির্ধারিত সময়ে স্টেশনে পৌঁছানোর পর ট্রেনের জন্য দীর্ঘক্ষণ অপেক্ষা করা বেশ বিরক্তিকর হতে পারে। তবে আপন...",
+    "published_at": "2026-11-27T15:11:00+00:00",
+    "modified_at": "2026-11-27T15:11:00+00:00",
+    "original_url": "https://www.techtunes.io/tutorial/tune-id/1025848",
+    "author": "ইমরান হোসেন",
+    "author_slug": "imran-hossan",
+    "categories": [
+      "টিউটোরিয়াল"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_fb65d92dee08ad98b723769dfa3b47a1-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2026/tutorial-1025848.md",
+    "content_hash": "4c51798eb9da4b73f2f1a09bdc83245d0786db79469b8b322c533403b3be0567"
+  },
+  {
     "archive_id": "techtunes-1025846",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -5156,7 +5244,7 @@
     "tags": [],
     "featured_image": "media/techtunes/techtunes_3ce05c99e2a43a7cb57f5ea19f2f69aa-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2026/sponsored-tune-1023447.md",
-    "content_hash": "69d84da878465d645898d35ca3b5d73aaeb28efe81b26896b510a3ac771fab0e"
+    "content_hash": "211f5d3b769418d203460c9d7b6eb87755e34d87e0e02d534f0e95d4bf78a826"
   },
   {
     "archive_id": "techtunes-1023443",
@@ -223589,6 +223677,28 @@
     "content_hash": "38f2d031161f0e0e0f2aff26b78906565715822865f90aa7de4fb9716416d509"
   },
   {
+    "archive_id": "techtunes-287821",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 287821,
+    "title": "ওয়েবসাইট সাইন্স [পর্ব ৩] :: কিছু কমন ভুল যেগুলো সুধরে নেয়া জরুরী",
+    "slug": "web-development-287821",
+    "language": "bn",
+    "excerpt": "ওয়েবসাইট সাইন্স ওয়েবসাইট সাইন্স [পর্ব ১] :: কেন একটা বাংলাদেশী সাইট ব্যার্থ হতে পারে। ওয়েবসাইট সাইন্স [পর্ব -২] :: ভিজিটর পাবেন মেইন সাইটের মোবাইল সেকশনে, আজ ওয়ার্ডপ্রেস। ওয়েবসাইট সাইন্স [পর্ব ৩] :: কিছু কমন ভুল যেগুলো সুধরে নেয়া জরুরী ওয়েবসাইট সাইন্স [পর্ব-৪] :: হোস্টিং নেয়ার...",
+    "published_at": "2014-05-24T20:05:00+00:00",
+    "modified_at": "2014-06-02T10:15:00+00:00",
+    "original_url": "https://www.techtunes.io/web-development/tune-id/287821",
+    "author": "শিমুল শাহরিয়ার",
+    "author_slug": "sximul",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Crow-myFBCover-1679.webp",
+    "markdown_path": "articles/techtunes/bangla/2014/web-development-287821.md",
+    "content_hash": "63758daac0b79932c11e9168986ff5a01b61822dfa6f54a90e6568f28b075bdf"
+  },
+  {
     "archive_id": "techtunes-282547",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -223609,6 +223719,28 @@
     "featured_image": "media/techtunes/555772_634557483226173_1494188281_n.webp",
     "markdown_path": "articles/techtunes/bangla/2014/programming-282547.md",
     "content_hash": "7d3c95bc40591d627a60aec1e13b96f607114363d87e16debe3ddb22d9ff0ae5"
+  },
+  {
+    "archive_id": "techtunes-281686",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 281686,
+    "title": "Android মজা [পর্ব-৫২] ::  কেউ আপনার মোবাইল ধরলে বেজে উঠবে (চমকে যাবে সবাই)",
+    "slug": "android-281686",
+    "language": "bn",
+    "excerpt": "Android মজা Android মজা [পর্ব-০১] :: অ্যান্ড্রয়েড মোবাইল ফোনের জন্য আকর্ষণীয় ইসলামি একটি Apps Android মজা [পর্ব-০২] :: নিয়ে নিন আপনার অ্যান্ড্রয়েড মোবাইল ফোনের জন্য দারুন একটি Live Wallpaper Android মজা [পর্ব-০৩] :: এনড্রয়োড ফোন ব্যবহারীরদের দারুণ এক Apps !! খুলে ফেলুন ঘরের দর...",
+    "published_at": "2014-04-10T16:53:00+00:00",
+    "modified_at": "2014-04-12T07:07:00+00:00",
+    "original_url": "https://www.techtunes.io/android/tune-id/281686",
+    "author": "হোছাইন আহম্মদ",
+    "author_slug": "hossian-ahmed",
+    "categories": [
+      "অ্যান্ড্রয়েড"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Final.webp",
+    "markdown_path": "articles/techtunes/bangla/2014/android-281686.md",
+    "content_hash": "66ee8189b2b8556b3b97454ca4aadad34fbfc00eb37a8ee10c4a0bd391888d9a"
   },
   {
     "archive_id": "techtunes-279382",
@@ -225131,6 +225263,28 @@
     "content_hash": "629fdd25335052ae30f77065f6d6a33f1e117fa978d07beee96b1b5dd37a6b94"
   },
   {
+    "archive_id": "techtunes-177858",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 177858,
+    "title": "গেমস জোন [পর্ব-১৪] :: প্রিভিউ: মেট্রো লাস্ট লাইট (মার্চ, ২০১৩)",
+    "slug": "games-177858",
+    "language": "bn",
+    "excerpt": "গেমস জোন গেমস জোন [পর্ব-৮১] :: Chernobyl Commando (মিলিটারী শুটার/২০১৩) গেমস জোন [পর্ব-২৭৯] :: এসো PSP গেমসগুলো এবার পিসি এবং স্মার্টফোনে খেলি! গেমস জোন [পর্ব-৭৪] :: টাইমশিফট (২০০৭/FPS/পেন্টিয়াম ৪) গেমস জোন [পর্ব-৫৬] :: The Witcher II: Assassins of Kings (2011) গেমস জোন [পর্ব...",
+    "published_at": "2013-01-03T08:28:00+00:00",
+    "modified_at": "2013-03-21T15:19:00+00:00",
+    "original_url": "https://www.techtunes.io/games/tune-id/177858",
+    "author": "ফাহাদ হোসেন",
+    "author_slug": "little-jimmy",
+    "categories": [
+      "গেমস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Metrolastlight.webp",
+    "markdown_path": "articles/techtunes/bangla/2013/games-177858.md",
+    "content_hash": "710c0308d7fa7dc2ccbb5a8343c9c543619dfe09166ad01a56f0e055f6f3b822"
+  },
+  {
     "archive_id": "techtunes-157736",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -225234,6 +225388,28 @@
     "featured_image": "media/techtunes/29-Nov-12-6-00-26-PM.webp",
     "markdown_path": "articles/techtunes/bangla/2012/featured-168868.md",
     "content_hash": "8420c54ae53760a7fe819fadabda5b7cccacf93b808d9284c80ba6ae40833fd2"
+  },
+  {
+    "archive_id": "techtunes-166647",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 166647,
+    "title": "পি এল সি সম্পর্কে জানুন [পর্ব-১১]",
+    "slug": "electronics-166647",
+    "language": "bn",
+    "excerpt": "পি এল সি সম্পর্কে জানুন পি এল সি সম্পর্কে জানুন [পর্ব-০১] পি এল সি সম্পর্কে জানুন [পর্ব-০২] পি এল সি সম্পর্কে জানুন [পর্ব-০৩] পি এল সি সম্পর্কে জানুন [পর্ব-০৪] পি এল সি সম্পর্কে জানুন [পর্ব-০৫] পি এল সি সম্পর্কে জানুন [পর্ব-০৬] পি এল সি সম্পর্কে জানুন [পর্ব-০৭] পি এল সি সম্পর্...",
+    "published_at": "2012-11-22T10:37:00+00:00",
+    "modified_at": "2012-11-22T10:48:00+00:00",
+    "original_url": "https://www.techtunes.io/electronics/tune-id/166647",
+    "author": "স্বপন",
+    "author_slug": "shopon-walton",
+    "categories": [
+      "ইলেক্ট্রনিক্স"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/PLC-75x75.webp",
+    "markdown_path": "articles/techtunes/bangla/2012/electronics-166647.md",
+    "content_hash": "f0554790ef6158f7c226f06f3bd094d891104c2a5ec8b4ed0c7afa44cc387b62"
   },
   {
     "archive_id": "techtunes-157280",
@@ -226976,6 +227152,28 @@
     "content_hash": "c7d162e9aaef0a94a696180568e315412482e6a740130f15342b0393a0730c2e"
   },
   {
+    "archive_id": "techtunes-55096",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 55096,
+    "title": "SEO চেইন টিউন [পর্ব-১]",
+    "slug": "internet-55096",
+    "language": "bn",
+    "excerpt": "SEO চেইন টিউন SEO চেইন টিউন [পর্ব-১] SEO চেইন টিউন [পর্ব-২] SEO চেইন টিউন [পর্ব-৩] SEO চেইন টিউন [পর্ব-৪] আপনাদের ভাল ভাল comments পেয়ে কাজ শুরু করলাম।আমি seo নিয়ে তেমন কিছু জানি না।যেটুকু জানি সেটুকু share করতে চাই।যারা অভিজ্ঞ তাদের কাছে আগে থেকে ক্ষমা চেয়ে নিচছি।আপনি ধরেন নত...",
+    "published_at": "2011-03-03T18:15:00+00:00",
+    "modified_at": "2011-03-21T20:21:00+00:00",
+    "original_url": "https://www.techtunes.io/internet/tune-id/55096",
+    "author": "শারাফাত হোসেন",
+    "author_slug": "sharafat",
+    "categories": [
+      "ইন্টারনেট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/seo.webp",
+    "markdown_path": "articles/techtunes/bangla/2011/internet-55096.md",
+    "content_hash": "f1f67ac88c3feee25beba7e2fff2e8322b06ba7ceee494ce44ac97f26d770ace"
+  },
+  {
     "archive_id": "techtunes-54392",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -227096,6 +227294,28 @@
     "content_hash": "d7f0e4d9d09313c0391c75648da92f28547b5646e3db9f7cf55afbeccde94bfc"
   },
   {
+    "archive_id": "techtunes-43766",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 43766,
+    "title": "আসুন জানি ডাইনোসরের শুরু থেকে শেষ পর্যন্ত জানা ও অজানা কিছু তথ্য",
+    "slug": "featured-43766",
+    "language": "bn",
+    "excerpt": "ডাইনোসর শব্দটির সাথে আমরা সবাই কমবেশী পরিচিত। শব্দটি মনে হতেই চোখের সামনে ভেসে ওঠে একটি বিশালদেহী জন্তুর অবয়ব। এ নিয়ে যেনো জানার আগ্রহের শেষ নেই। এক সময়ের পৃথিবীর সবচেয়ে বিশাল ও বিরাট আর শক্তিশালী এ জন্তুটি পৃথিবীতে বিচরণ করেছিল প্রায় ১৬০ মিলিয়ন বা ১৬০০০০০০০ বছর যাবত। পৃথিবীতে...",
+    "published_at": "2010-12-08T13:52:00+00:00",
+    "modified_at": "2017-12-27T12:06:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/43766",
+    "author": "MITHU",
+    "author_slug": "mithublue",
+    "categories": [
+      "নির্বাচিত"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Dinosaur_Namesdreamstime_xl_20892362-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2010/featured-43766.md",
+    "content_hash": "40534dd030bd6ea550e963b2bebdf8efe92f406e5e78c7dde392a73af023d074"
+  },
+  {
     "archive_id": "techtunes-39614",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -227122,6 +227342,28 @@
     "featured_image": "media/techtunes/Alien-Awakening-Covenant-Sequel-Engineers-Return-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2010/featured-39614.md",
     "content_hash": "86305b9c7f6e45d833c2f4f2dd818b9330e7ac4563b5d1156f16cc2a0746f17e"
+  },
+  {
+    "archive_id": "techtunes-30586",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 30586,
+    "title": "একটি স্বপ্নের ডানা মেলা এবং একটি ইতিহাস",
+    "slug": "featured-30586",
+    "language": "bn",
+    "excerpt": "রাইট ভাতৃদ্বয় পৃথিবীবাসীর স্বপ্নকে যে ডানায় ভাসিয়েছিলেন, সেই স্বপ্ন ডানাকে যুগে যুগে রঙিন করে গেছে হাজারো প্রকৌশলী এবং বিজ্ঞানীরা। কখনও রণক্ষেত্রে কখনও বা জীবন রক্ষায় আবর কখনও কখনও বিলাসীতায়। এর আরো অনেক বছর পরের কথা, পৃথিবী যখন ন্যাচারাল এ্যানার্জী হারাতে বসেছে। বিজ্ঞানীদের ধ...",
+    "published_at": "2010-07-29T18:06:00+00:00",
+    "modified_at": "2010-10-12T18:45:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/30586",
+    "author": "দুঃসাহসী টিনটিন",
+    "author_slug": "sohanboy",
+    "categories": [
+      "নির্বাচিত"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/aeroplane-Warners.webp",
+    "markdown_path": "articles/techtunes/bangla/2010/featured-30586.md",
+    "content_hash": "9207c7a82c65b67361ab5a80f03f9294576cd7b361f62f03d23e4b6025bd8d24"
   },
   {
     "archive_id": "techtunes-29846",
@@ -227508,6 +227750,28 @@
     "featured_image": "media/techtunes/techtunes_9ea0495a18717fcb5e9621f92d50e07b-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2008/featured-2001.md",
     "content_hash": "d21eeb1bd362b33920782a0949b59178568b40b8b4cd348cae691b6c9b76a686"
+  },
+  {
+    "archive_id": "techtunes-1457",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1457,
+    "title": "ফটোশপে Glitter Text Animation",
+    "slug": "featured-1457",
+    "language": "bn",
+    "excerpt": "Glitter টেক্স অ্যানিমেশন তৈরির জন্য অন্য লাইনে কিছু সাইট রয়েছে, সেখান থেকে আপনি সহজেই নিজের জন্য Gilitter টেক্স অ্যানিমেশন বানিয়ে নিতে পারেন। কিন্তু আজ আমরা দেখবো কিভাবে ফটোশপ হতে এই কাজটা করা যায়। ১। ফটোশপ চালু করুন এবং File মেনু হতে newতে ক্লিক করুন। এবার Width 600 এবং heigh...",
+    "published_at": "2008-10-10T15:59:00+00:00",
+    "modified_at": "2018-03-14T12:59:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/1457",
+    "author": "মাইক্রোকাতার",
+    "author_slug": "microqatar",
+    "categories": [
+      "টিউটোরিয়াল"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_ce9a9dff786bcce8eb78c5bc6556205e-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-1457.md",
+    "content_hash": "e941798cdf2622eb91b5e769c57a9da7ca821f66bd0749f090ac2fca460a855b"
   },
   {
     "archive_id": "techtunes-1335",
@@ -227905,6 +228169,28 @@
     "featured_image": "media/techtunes/techtunes_23a4c8f14656e83ea66148476294a8bd-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2008/featured-586.md",
     "content_hash": "a58fa32a25e34e9b4990508cad467b6289de3b37bbf1702af2705d85588db710"
+  },
+  {
+    "archive_id": "techtunes-538",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 538,
+    "title": "ব্রাউজার মার্কেট হারাচ্ছে ইন্টারনেট এক্সপ্লোরার",
+    "slug": "featured-538",
+    "language": "bn",
+    "excerpt": "একটা সময় ছিল যখন আমি ডেস্কটপের সেই নীল আইকনটিকেই ইন্টারনেট ভাবতাম! হয়ত অনেকে এখনও ভেবে থাকেন। অবাক হওয়ার কিছু নাই, আমরা যে কোথায় আছি তা একটু চোখ কান খোলা রাখলেই বোঝা যায়। এখন হয়ত অনেকেই বলবেন মজিলার মত ব্রাউজার থাকতে এখনও কে ইন্টারনেট এক্সপ্লোরার ইউজ করে? আছে রে ভাই, এমন পাগল ...",
+    "published_at": "2008-07-14T13:45:00+00:00",
+    "modified_at": "2018-03-31T04:57:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/538",
+    "author": "দুঃসাহসী টিনটিন",
+    "author_slug": "sohanboy",
+    "categories": [
+      "খবর"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_4558fb740e070dbec783ed749a219853.webp",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-538.md",
+    "content_hash": "5820bc8eb337b4db710cb94ac64858431461b49325a6435fb4e39cf6b49b533e"
   },
   {
     "archive_id": "techtunes-510",

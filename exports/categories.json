@@ -42,7 +42,7 @@
     "name": "ইন্টারনেট",
     "slug": "internet",
     "description": "",
-    "count": 311
+    "count": 312
   },
   {
     "id": 13,
@@ -60,7 +60,7 @@
     "name": "টিউটোরিয়াল",
     "slug": "tutorial",
     "description": "",
-    "count": 282
+    "count": 284
   },
   {
     "id": 105,
@@ -78,7 +78,7 @@
     "name": "অ্যান্ড্রয়েড",
     "slug": "android",
     "description": "",
-    "count": 244
+    "count": 245
   },
   {
     "id": 93,
@@ -141,7 +141,7 @@
     "name": "ফেসবুক",
     "slug": "facebook",
     "description": "",
-    "count": 137
+    "count": 138
   },
   {
     "id": 130,
@@ -159,7 +159,7 @@
     "name": "নির্বাচিত",
     "slug": "featured",
     "description": "",
-    "count": 124
+    "count": 126
   },
   {
     "id": 8,
@@ -204,7 +204,7 @@
     "name": "খবর",
     "slug": "news",
     "description": "",
-    "count": 109
+    "count": 110
   },
   {
     "id": 113,
@@ -222,7 +222,7 @@
     "name": "গেমস",
     "slug": "games",
     "description": "",
-    "count": 95
+    "count": 96
   },
   {
     "id": 49,
@@ -231,7 +231,7 @@
     "name": "ওয়েব ডেভেলপমেন্ট",
     "slug": "web-development",
     "description": "",
-    "count": 92
+    "count": 95
   },
   {
     "id": 104,
@@ -267,7 +267,7 @@
     "name": "ইলেক্ট্রনিক্স",
     "slug": "electronics",
     "description": "",
-    "count": 76
+    "count": 77
   },
   {
     "id": 4,
