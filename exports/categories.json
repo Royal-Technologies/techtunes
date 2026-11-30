@@ -42,7 +42,7 @@
     "name": "ইন্টারনেট",
     "slug": "internet",
     "description": "",
-    "count": 312
+    "count": 313
   },
   {
     "id": 13,
@@ -51,7 +51,7 @@
     "name": "অ্যান্ড্রয়েড Apps",
     "slug": "android-apps",
     "description": "",
-    "count": 300
+    "count": 301
   },
   {
     "id": 76,
@@ -87,7 +87,7 @@
     "name": "ডাউনলোড",
     "slug": "download",
     "description": "",
-    "count": 200
+    "count": 201
   },
   {
     "id": 115,
@@ -96,7 +96,7 @@
     "name": "বিজ্ঞান ও প্রযুক্তি",
     "slug": "sci-tech",
     "description": "",
-    "count": 181
+    "count": 182
   },
   {
     "id": 22,
@@ -141,7 +141,7 @@
     "name": "ফেসবুক",
     "slug": "facebook",
     "description": "",
-    "count": 138
+    "count": 139
   },
   {
     "id": 130,
@@ -159,7 +159,7 @@
     "name": "নির্বাচিত",
     "slug": "featured",
     "description": "",
-    "count": 126
+    "count": 127
   },
   {
     "id": 8,
@@ -177,7 +177,7 @@
     "name": "উইন্ডোস",
     "slug": "windows",
     "description": "",
-    "count": 119
+    "count": 120
   },
   {
     "id": 106,
@@ -222,7 +222,7 @@
     "name": "গেমস",
     "slug": "games",
     "description": "",
-    "count": 96
+    "count": 98
   },
   {
     "id": 49,
@@ -231,7 +231,7 @@
     "name": "ওয়েব ডেভেলপমেন্ট",
     "slug": "web-development",
     "description": "",
-    "count": 95
+    "count": 97
   },
   {
     "id": 104,

@@ -1,5 +1,71 @@
 [
   {
+    "archive_id": "techtunes-1025874",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025874,
+    "title": "EmrazTV — Windows PC-তে 450+ Live TV ও Sports দেখুন ফ্রিতে  Best Free IPTV Player for Windows 10/11",
+    "slug": "windows-1025874",
+    "language": "bn",
+    "excerpt": "কম্পিউটারে বাংলা টিভি, লাইভ ফুটবল, ক্রিকেট ও আন্তর্জাতিক স্পোর্টস চ্যানেল দেখতে চান? এবার আর আলাদা IPTV Playlist খোঁজা, Android Emulator ব্যবহার কিংবা বিরক্তিকর বিজ্ঞাপণ সহ্য করার প্রয়োজন নেই! পরিচিত হোন EmrazTV Desktop-এর সঙ্গে — Windows 10 ও Windows 11-এর জন্য তৈরি একটি ফ্রি...",
+    "published_at": "2026-11-29T07:34:00+00:00",
+    "modified_at": "2026-11-29T07:34:00+00:00",
+    "original_url": "https://www.techtunes.io/windows/tune-id/1025874",
+    "author": "ইমরাজ হোসেন",
+    "author_slug": "matir-manus",
+    "categories": [
+      "উইন্ডোস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_02819ba731ad09912c9d2a77f009f1df-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2026/windows-1025874.md",
+    "content_hash": "5e07eb1bddf6c293c044762c947228bdf129041a7d4c1dadbb3cc3a3d8a1d83a"
+  },
+  {
+    "archive_id": "techtunes-1025872",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025872,
+    "title": "Hosted AI vs Self-Hosted AI Models for ERP Data",
+    "slug": "web-development-1025872",
+    "language": "en",
+    "excerpt": "Short answer: hosted AI services give stronger models with almost no setup, while self-hosted models keep prompts on your own servers at the cost of effort and usually of quality. Pick by how sensitive the data is and how much quality you need, and send only the records a task...",
+    "published_at": "2026-11-29T06:02:00+00:00",
+    "modified_at": "2026-11-29T06:02:00+00:00",
+    "original_url": "https://www.techtunes.io/web-development/tune-id/1025872",
+    "author": "মোহাম্মদ জাকির হোসেন",
+    "author_slug": "reckontech",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_afcf6845de93aed216c23646eb259891-640x360.webp",
+    "markdown_path": "articles/techtunes/english/2026/web-development-1025872.md",
+    "content_hash": "3c7fbc903ac8d4389dd60f1d60948917b7ffc8c6b14f652baa1a640b6dd7b625"
+  },
+  {
+    "archive_id": "techtunes-1025869",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 1025869,
+    "title": "মাস শেষে টাকা কোথায় গেল বুঝতে পারছেন না? প্রতিদিনের আয়-ব্যয়ের হিসাব রাখুন Monevia অ্যাপে!",
+    "slug": "android-apps-1025869",
+    "language": "bn",
+    "excerpt": "মাসের শুরুতে বেতন বা আয় হাতে আসে, কিন্তু মাস শেষ হওয়ার আগেই অনেক সময় টাকা কোথায় খরচ হয়ে গেল তা আর মনে থাকে না। বাজার, যাতায়াত, খাবার, বিল কিংবা ছোটখাটো কেনাকাটা—প্রতিদিনের এসব খরচের হিসাব রাখা সত্যিই কঠিন। এই সমস্যার সহজ সমাধান হতে পারে Monevia – Daily Expense । Monevia একটি স...",
+    "published_at": "2026-11-28T20:33:00+00:00",
+    "modified_at": "2026-11-28T20:33:00+00:00",
+    "original_url": "https://www.techtunes.io/android-apps/tune-id/1025869",
+    "author": "মোঃ রাসেল",
+    "author_slug": "mdraseljkt",
+    "categories": [
+      "অ্যান্ড্রয়েড Apps"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_82afec8aeffe95e3afd546d18d16ca73-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2026/android-apps-1025869.md",
+    "content_hash": "327e8159447bef43e9dfc73ec87b46f6d76da88b6fd12868749efe0f0cde4714"
+  },
+  {
     "archive_id": "techtunes-1025858",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -5244,7 +5310,7 @@
     "tags": [],
     "featured_image": "media/techtunes/techtunes_3ce05c99e2a43a7cb57f5ea19f2f69aa-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2026/sponsored-tune-1023447.md",
-    "content_hash": "211f5d3b769418d203460c9d7b6eb87755e34d87e0e02d534f0e95d4bf78a826"
+    "content_hash": "5a1fc72f92430b6994c27c5f8b1ab6af0f4c1532ad045e6bc908584b13636043"
   },
   {
     "archive_id": "techtunes-1023443",
@@ -115304,6 +115370,28 @@
     "content_hash": "178b39deb462ab927fb99290d0178b7376a9119c99346c8f0b4a5cc96bef65fc"
   },
   {
+    "archive_id": "techtunes-656235",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 656235,
+    "title": "মোবাইলে ফেসবুক আইডি যেভাবে ডিজেবল করবেন?",
+    "slug": "facebook-656235",
+    "language": "bn",
+    "excerpt": "আশা করি, আপনাদের সবার মোবাইলে ফেসবুক অ্যাপ ইন্সটল রয়েছে। এবার আইডি ডিএক্টিভেট করার জন্য আমরা কতগুলি স্টেপ ফলো করব, আমি ধাপে ধাপে ছবিসহ নিচে দেখিয়ে দিয়েছি সেগুলি আপনি স্টেপ বাই স্টেপ ফলো করুন এবং নিজের আইডি ৫ মিনিটে ডিজেবল করেনিন। তাহলে চুলুন শুরু করা যাক – প্রথম ধাপ:- নিজের...",
+    "published_at": "2020-06-03T15:24:00+00:00",
+    "modified_at": "2020-06-03T15:27:00+00:00",
+    "original_url": "https://www.techtunes.io/facebook/tune-id/656235",
+    "author": "জামান কবির",
+    "author_slug": "jamanali",
+    "categories": [
+      "ফেসবুক"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_8f2561036e4d438a8353dc170c648328-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2020/facebook-656235.md",
+    "content_hash": "3b6b3d0f6ac85dd2214cb5fd491f11e337a49525660cf171109aa90f007fa157"
+  },
+  {
     "archive_id": "techtunes-656219",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -153594,6 +153682,28 @@
     "featured_image": "media/techtunes/techtunes_f050cac87c342c7b86ddb22f94048f3d-640x360.webp",
     "markdown_path": "articles/techtunes/bangla/2018/news-580169.md",
     "content_hash": "0deb415f080fb61ec61a12eef7ea09267ddd51537ea08c5ce83e989c254416b6"
+  },
+  {
+    "archive_id": "techtunes-580071",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 580071,
+    "title": "ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত আপনার ফলোয়ার বাড়িয়ে নিন",
+    "slug": "internet-580071",
+    "language": "bn",
+    "excerpt": "সুপ্রিয় টেকটিউনস কমিউনিটি, আশাকরি ভালোই আছেন। আমিও আল্লাহর রহমত এবং আপনাদের দোয়ায় ভালোই আছি। আজ আমরা জানব যে কিভাবে ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত ফলোয়ার বাড়ানো যায়। নিচের ভিডিওটিতে ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত ফলোয়ার বাড়ানোর পদ্ধতিটি খুব সুন্দর ভাবে দেখানো হয়...",
+    "published_at": "2018-05-11T09:00:00+00:00",
+    "modified_at": "2018-05-11T11:02:00+00:00",
+    "original_url": "https://www.techtunes.io/internet/tune-id/580071",
+    "author": "মুহাম্মাদ আব্দুল আলিম",
+    "author_slug": "maalim",
+    "categories": [
+      "ইন্টারনেট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_7854f473463949e7fa0f55c6626c3a01-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2018/internet-580071.md",
+    "content_hash": "484d475faf93062ef615c05ac94442e4702bceff20959240363000044ba4fcde"
   },
   {
     "archive_id": "techtunes-579288",
@@ -223611,6 +223721,28 @@
     "content_hash": "a7d2a5ac3d58ef80bf309c0ed650881634fc94b8d64ce4c61d1c39df29b2f2a9"
   },
   {
+    "archive_id": "techtunes-294229",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 294229,
+    "title": "বিজ্ঞানের খাতা [পর্ব-৪৮] :: প্রোপেন (জ্বালানী গ্যাস)",
+    "slug": "sci-tech-294229",
+    "language": "bn",
+    "excerpt": "বিজ্ঞানের খাতা বিজ্ঞানের খাতা [পর্ব-০১] :: হঠাৎ করেই ডিনামাইট আবিষ্কার বিজ্ঞানের খাতা [পর্ব-০২] :: ভূল করে ভায়াগ্রা বিজ্ঞানের খাতা [পর্ব-০৩] :: চিনি চিনি মনে হয় তবু চিনি না! প্রথম বিকল্প চিনি স্যাকারিন আবিষ্কারের কথা। বিজ্ঞানের খাতা [পর্ব-০৪] :: চুলা নিয়ে চুলাচুলিঃ মাইক্রোও...",
+    "published_at": "2014-07-09T15:24:00+00:00",
+    "modified_at": "2014-07-09T17:29:00+00:00",
+    "original_url": "https://www.techtunes.io/sci-tech/tune-id/294229",
+    "author": "সরদার ফেরদৌস",
+    "author_slug": "dokhinabatas",
+    "categories": [
+      "বিজ্ঞান ও প্রযুক্তি"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/chemistry.webp",
+    "markdown_path": "articles/techtunes/bangla/2014/sci-tech-294229.md",
+    "content_hash": "ce88becfbfb9c594ed9b0fe83ac344b68c0a79f8c9fe6dfe717c7205ec80e0d0"
+  },
+  {
     "archive_id": "techtunes-292630",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -224919,6 +225051,28 @@
     "content_hash": "87985f3e9a4494921b7d99a09566db057bc8a95d45f8c97dea5cac72248e25aa"
   },
   {
+    "archive_id": "techtunes-198209",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 198209,
+    "title": "গেমস জোন [পর্ব-৫৯] :: The King of Fighters 2006 (3D/PS2/1.40GB)",
+    "slug": "games-198209",
+    "language": "bn",
+    "excerpt": "গেমস জোন গেমস জোন [পর্ব-৮১] :: Chernobyl Commando (মিলিটারী শুটার/২০১৩) গেমস জোন [পর্ব-২৭৯] :: এসো PSP গেমসগুলো এবার পিসি এবং স্মার্টফোনে খেলি! গেমস জোন [পর্ব-৭৪] :: টাইমশিফট (২০০৭/FPS/পেন্টিয়াম ৪) গেমস জোন [পর্ব-৫৬] :: The Witcher II: Assassins of Kings (2011) গেমস জোন [পর্ব...",
+    "published_at": "2013-04-01T15:49:00+00:00",
+    "modified_at": "2013-04-02T03:38:00+00:00",
+    "original_url": "https://www.techtunes.io/games/tune-id/198209",
+    "author": "ফাহাদ হোসেন",
+    "author_slug": "little-jimmy",
+    "categories": [
+      "গেমস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/CV.webp",
+    "markdown_path": "articles/techtunes/bangla/2013/games-198209.md",
+    "content_hash": "9c1bae33dd736bfc2457147550ab2117bad2b1b79e9f1563a47e8a2c84569a86"
+  },
+  {
     "archive_id": "techtunes-198154",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -225237,6 +225391,28 @@
     "featured_image": "media/techtunes/Untitled-1-copy_06776757.webp",
     "markdown_path": "articles/techtunes/bangla/2013/adobe-photoshop-184031.md",
     "content_hash": "847b044121f436448a0f5045be2430819acbfc1fa371a9efeedffd0927345bec"
+  },
+  {
+    "archive_id": "techtunes-180750",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 180750,
+    "title": "গেমস জোন [পর্ব-২৩] :: (প্রিভিউ) Delta Force: Angel Falls",
+    "slug": "games-180750",
+    "language": "bn",
+    "excerpt": "গেমস জোন গেমস জোন [পর্ব-৮১] :: Chernobyl Commando (মিলিটারী শুটার/২০১৩) গেমস জোন [পর্ব-২৭৯] :: এসো PSP গেমসগুলো এবার পিসি এবং স্মার্টফোনে খেলি! গেমস জোন [পর্ব-৭৪] :: টাইমশিফট (২০০৭/FPS/পেন্টিয়াম ৪) গেমস জোন [পর্ব-৫৬] :: The Witcher II: Assassins of Kings (2011) গেমস জোন [পর্ব...",
+    "published_at": "2013-01-18T11:08:00+00:00",
+    "modified_at": "2013-03-21T17:40:00+00:00",
+    "original_url": "https://www.techtunes.io/games/tune-id/180750",
+    "author": "ফাহাদ হোসেন",
+    "author_slug": "little-jimmy",
+    "categories": [
+      "গেমস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Battlfield-4-Screenshot.webp",
+    "markdown_path": "articles/techtunes/bangla/2013/games-180750.md",
+    "content_hash": "8f7db287d12b4ae40a234022432062cab5de374e7f3afd534439638bba1da641"
   },
   {
     "archive_id": "techtunes-178736",
@@ -225795,7 +225971,7 @@
     "tags": [],
     "featured_image": "https://dnc.techtunes.io/tDrive/tuner/ranapatwary/126074/techtunes_719d4e5c6697692d590858c336c9272d-640x360.jfif",
     "markdown_path": "articles/techtunes/bangla/2012/featured-126074.md",
-    "content_hash": "ee1b7f1d4bee472b60735e66192ba45a781cc835a792287c7fbdbc59c69c01da"
+    "content_hash": "6a815e892ecd4e4b85dd4bd25270dbd3904777c25a3def1674c6b4e5e7148520"
   },
   {
     "archive_id": "techtunes-125437",
@@ -227316,6 +227492,28 @@
     "content_hash": "40534dd030bd6ea550e963b2bebdf8efe92f406e5e78c7dde392a73af023d074"
   },
   {
+    "archive_id": "techtunes-42699",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 42699,
+    "title": "এক ডেস্কটপেই ৬ ডেস্কটপের কাজ করুন 3D ডেস্কটপ এখন আপনার হাতের নাগালেই",
+    "slug": "featured-42699",
+    "language": "bn",
+    "excerpt": "সব সময়তো 3D মুভির কথা শুনে এসেছেন। 3D ডেস্কটপের কথা শুনেছেন? যারা লিনাক্সে আছেন তারা হয়তো এর স্বাদ আগেই নিয়েছেন। 3D ডেস্কটপ বলতে মাল্টি ডেস্কটপ বুঝাচ্ছি। অর্থাৎ এক পিসিতেই অনেকগুলা ডেস্কটপ। কি এখনও বুঝতে পারছেন না? তাহলে নিচের ছবিটা দেখেন। তাহলেই সব ক্লিয়ার হয়ে যাবে। এবার নিশ্...",
+    "published_at": "2010-12-01T13:01:00+00:00",
+    "modified_at": "2021-08-29T05:59:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/42699",
+    "author": "হাসান যোবায়ের",
+    "author_slug": "hasan-jubair",
+    "categories": [
+      "নির্বাচিত"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_c4ca4238a0b923820dcc509a6f75849b-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2010/featured-42699.md",
+    "content_hash": "68b007651317055e4986ce0aaa95b91025335ce52c70e7ad9ea4bae64313f5fc"
+  },
+  {
     "archive_id": "techtunes-39614",
     "source": "techtunes",
     "source_name": "টেকটিউনস (Techtunes)",
@@ -228125,6 +228323,50 @@
     "featured_image": "https://www.techtunes.io/uploads/images/tunimages/2008/08/drop-clock02.jpg",
     "markdown_path": "articles/techtunes/bangla/2008/featured-695.md",
     "content_hash": "3a4ce6ed705a9b4ebdbbd6e0cf1daf6db906b935e2aff9c25cb3d245862403d8"
+  },
+  {
+    "archive_id": "techtunes-668",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 668,
+    "title": "ওয়েব সাইট তৈরী করার অতি প্রয়োজনীয় ৩০ টি টুলস",
+    "slug": "featured-668",
+    "language": "bn",
+    "excerpt": "নিচে আলোচিত ৩০টি প্রয়োজনীয় টুলস দ্বারা আপনি জানতে পারবেন কিভাবে ওয়েব পেজ তৈরী করতে হয়, এর জন্য কি কি টুলস লাগবে, কোথায় সেগুলো পাবেন,কিভাবে আপলোড করতে হয়,ম্যানেজ করার টুলস,জনপ্রিয়তার মাপকাঠি এবং সার্চ ইন্জিনে কিভাবে নিবন্ধন করতে হয় ইত্যাদি।যারা ওয়েব পেজ নিয়ে কাজ করতে চান তাদের ...",
+    "published_at": "2008-07-30T07:18:00+00:00",
+    "modified_at": "2017-12-12T04:18:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/668",
+    "author": "diganto",
+    "author_slug": "diganto",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Tools-to-help-you-Kick-Start-your-Web-Development-Career-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-668.md",
+    "content_hash": "829d6ed9a5aa7b06cc7ca1622a79897096dea34b4d69a452f0d906b9cc7d4da9"
+  },
+  {
+    "archive_id": "techtunes-644",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "wordpress_id": 644,
+    "title": "চুপিসারে কি ঘটছে আপনার হার্ডডিস্কে?",
+    "slug": "featured-644",
+    "language": "bn",
+    "excerpt": "আমরা সাধারনত পিসি তে যখন কোন কাজ করে থাকি তখন হার্ডডিস্ক একটু সাউন্ড করে থাকে এবং লেড ফ্ল্যাশলাইট অনবরত জ্বলতে নিভতে থাকে। এটা খুবই সাধারন এবং আমাদের সবার কাছে পরিচিত একটি ব্যাপার। কিন্তু মাঝে মাঝে কম্পিউটারে কোন কাজ না করলেও হার্ডডিস্কে অনেক আওয়াজ হতে থাকে এবং অনবরত পাগলের মত...",
+    "published_at": "2008-07-28T18:54:00+00:00",
+    "modified_at": "2018-02-17T11:07:00+00:00",
+    "original_url": "https://www.techtunes.io/featured/tune-id/644",
+    "author": "দুঃসাহসী টিনটিন",
+    "author_slug": "sohanboy",
+    "categories": [
+      "ডাউনলোড"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_3b5db135dd06df9bc8c7c994976d5023-640x360.webp",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-644.md",
+    "content_hash": "fbb2d7a86f92ebf83174d8bfcdd2b2178234d321541dabc0b1e861af3114c887"
   },
   {
     "archive_id": "techtunes-624",

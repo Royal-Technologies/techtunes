@@ -1,5 +1,74 @@
 [
   {
+    "archive_id": "techtunes-1025874",
+    "tune_id": 1025874,
+    "title": "EmrazTV — Windows PC-তে 450+ Live TV ও Sports দেখুন ফ্রিতে  Best Free IPTV Player for Windows 10/11",
+    "slug": "windows-1025874",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2026-11-29T07:34:00+00:00",
+    "modified_at": "2026-11-29T07:34:00+00:00",
+    "year": "2026",
+    "excerpt": "কম্পিউটারে বাংলা টিভি, লাইভ ফুটবল, ক্রিকেট ও আন্তর্জাতিক স্পোর্টস চ্যানেল দেখতে চান? এবার আর আলাদা IPTV Playlist খোঁজা, Android Emulator ব্যবহার কিংবা বিরক্তিকর বিজ্ঞাপণ সহ্য করার প্রয়োজন নেই! পরিচিত হোন EmrazTV Desktop-এর সঙ্গে — Windows 10 ও Windows 11-এর জন্য তৈরি একটি ফ্রি...",
+    "author": "ইমরাজ হোসেন",
+    "author_slug": "matir-manus",
+    "author_url": "https://www.techtunes.io/tuner/matir-manus",
+    "categories": [
+      "উইন্ডোস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_02819ba731ad09912c9d2a77f009f1df-640x360.webp",
+    "original_url": "https://www.techtunes.io/windows/tune-id/1025874",
+    "markdown_path": "articles/techtunes/bangla/2026/windows-1025874.md"
+  },
+  {
+    "archive_id": "techtunes-1025872",
+    "tune_id": 1025872,
+    "title": "Hosted AI vs Self-Hosted AI Models for ERP Data",
+    "slug": "web-development-1025872",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "en",
+    "published_at": "2026-11-29T06:02:00+00:00",
+    "modified_at": "2026-11-29T06:02:00+00:00",
+    "year": "2026",
+    "excerpt": "Short answer: hosted AI services give stronger models with almost no setup, while self-hosted models keep prompts on your own servers at the cost of effort and usually of quality. Pick by how sensitive the data is and how much quality you need, and send only the records a task...",
+    "author": "মোহাম্মদ জাকির হোসেন",
+    "author_slug": "reckontech",
+    "author_url": "https://www.techtunes.io/tuner/reckontech",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_afcf6845de93aed216c23646eb259891-640x360.webp",
+    "original_url": "https://www.techtunes.io/web-development/tune-id/1025872",
+    "markdown_path": "articles/techtunes/english/2026/web-development-1025872.md"
+  },
+  {
+    "archive_id": "techtunes-1025869",
+    "tune_id": 1025869,
+    "title": "মাস শেষে টাকা কোথায় গেল বুঝতে পারছেন না? প্রতিদিনের আয়-ব্যয়ের হিসাব রাখুন Monevia অ্যাপে!",
+    "slug": "android-apps-1025869",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2026-11-28T20:33:00+00:00",
+    "modified_at": "2026-11-28T20:33:00+00:00",
+    "year": "2026",
+    "excerpt": "মাসের শুরুতে বেতন বা আয় হাতে আসে, কিন্তু মাস শেষ হওয়ার আগেই অনেক সময় টাকা কোথায় খরচ হয়ে গেল তা আর মনে থাকে না। বাজার, যাতায়াত, খাবার, বিল কিংবা ছোটখাটো কেনাকাটা—প্রতিদিনের এসব খরচের হিসাব রাখা সত্যিই কঠিন। এই সমস্যার সহজ সমাধান হতে পারে Monevia – Daily Expense । Monevia একটি স...",
+    "author": "মোঃ রাসেল",
+    "author_slug": "mdraseljkt",
+    "author_url": "https://www.techtunes.io/tuner/mdraseljkt",
+    "categories": [
+      "অ্যান্ড্রয়েড Apps"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_82afec8aeffe95e3afd546d18d16ca73-640x360.webp",
+    "original_url": "https://www.techtunes.io/android-apps/tune-id/1025869",
+    "markdown_path": "articles/techtunes/bangla/2026/android-apps-1025869.md"
+  },
+  {
     "archive_id": "techtunes-1025858",
     "tune_id": 1025858,
     "title": "ERP Implementation Cost in Bangladesh: What Drives It",
@@ -120029,6 +120098,29 @@
     "markdown_path": "articles/techtunes/bangla/2020/tips-and-tricks-656338.md"
   },
   {
+    "archive_id": "techtunes-656235",
+    "tune_id": 656235,
+    "title": "মোবাইলে ফেসবুক আইডি যেভাবে ডিজেবল করবেন?",
+    "slug": "facebook-656235",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2020-06-03T15:24:00+00:00",
+    "modified_at": "2020-06-03T15:27:00+00:00",
+    "year": "2020",
+    "excerpt": "আশা করি, আপনাদের সবার মোবাইলে ফেসবুক অ্যাপ ইন্সটল রয়েছে। এবার আইডি ডিএক্টিভেট করার জন্য আমরা কতগুলি স্টেপ ফলো করব, আমি ধাপে ধাপে ছবিসহ নিচে দেখিয়ে দিয়েছি সেগুলি আপনি স্টেপ বাই স্টেপ ফলো করুন এবং নিজের আইডি ৫ মিনিটে ডিজেবল করেনিন। তাহলে চুলুন শুরু করা যাক – প্রথম ধাপ:- নিজের...",
+    "author": "জামান কবির",
+    "author_slug": "jamanali",
+    "author_url": "https://www.techtunes.io/tuner/jamanali",
+    "categories": [
+      "ফেসবুক"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_8f2561036e4d438a8353dc170c648328-640x360.webp",
+    "original_url": "https://www.techtunes.io/facebook/tune-id/656235",
+    "markdown_path": "articles/techtunes/bangla/2020/facebook-656235.md"
+  },
+  {
     "archive_id": "techtunes-656219",
     "tune_id": 656219,
     "title": "রাসায়নিক সম্পর্কে প্রয়োজনীয় তথ্য  যা আপনার জানা উচিৎ",
@@ -159880,6 +159972,29 @@
     "featured_image": "media/techtunes/techtunes_f050cac87c342c7b86ddb22f94048f3d-640x360.webp",
     "original_url": "https://www.techtunes.io/news/tune-id/580169",
     "markdown_path": "articles/techtunes/bangla/2018/news-580169.md"
+  },
+  {
+    "archive_id": "techtunes-580071",
+    "tune_id": 580071,
+    "title": "ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত আপনার ফলোয়ার বাড়িয়ে নিন",
+    "slug": "internet-580071",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2018-05-11T09:00:00+00:00",
+    "modified_at": "2018-05-11T11:02:00+00:00",
+    "year": "2018",
+    "excerpt": "সুপ্রিয় টেকটিউনস কমিউনিটি, আশাকরি ভালোই আছেন। আমিও আল্লাহর রহমত এবং আপনাদের দোয়ায় ভালোই আছি। আজ আমরা জানব যে কিভাবে ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত ফলোয়ার বাড়ানো যায়। নিচের ভিডিওটিতে ফেসবুক আইডিতে ফলো বাটন যোগ করে দ্রুত ফলোয়ার বাড়ানোর পদ্ধতিটি খুব সুন্দর ভাবে দেখানো হয়...",
+    "author": "মুহাম্মাদ আব্দুল আলিম",
+    "author_slug": "maalim",
+    "author_url": "https://www.techtunes.io/tuner/maalim",
+    "categories": [
+      "ইন্টারনেট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_7854f473463949e7fa0f55c6626c3a01-640x360.webp",
+    "original_url": "https://www.techtunes.io/internet/tune-id/580071",
+    "markdown_path": "articles/techtunes/bangla/2018/internet-580071.md"
   },
   {
     "archive_id": "techtunes-579288",
@@ -232635,6 +232750,29 @@
     "markdown_path": "articles/techtunes/bangla/2014/adobe-aftereffects-297051.md"
   },
   {
+    "archive_id": "techtunes-294229",
+    "tune_id": 294229,
+    "title": "বিজ্ঞানের খাতা [পর্ব-৪৮] :: প্রোপেন (জ্বালানী গ্যাস)",
+    "slug": "sci-tech-294229",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2014-07-09T15:24:00+00:00",
+    "modified_at": "2014-07-09T17:29:00+00:00",
+    "year": "2014",
+    "excerpt": "বিজ্ঞানের খাতা বিজ্ঞানের খাতা [পর্ব-০১] :: হঠাৎ করেই ডিনামাইট আবিষ্কার বিজ্ঞানের খাতা [পর্ব-০২] :: ভূল করে ভায়াগ্রা বিজ্ঞানের খাতা [পর্ব-০৩] :: চিনি চিনি মনে হয় তবু চিনি না! প্রথম বিকল্প চিনি স্যাকারিন আবিষ্কারের কথা। বিজ্ঞানের খাতা [পর্ব-০৪] :: চুলা নিয়ে চুলাচুলিঃ মাইক্রোও...",
+    "author": "সরদার ফেরদৌস",
+    "author_slug": "dokhinabatas",
+    "author_url": "https://www.techtunes.io/tuner/dokhinabatas",
+    "categories": [
+      "বিজ্ঞান ও প্রযুক্তি"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/chemistry.webp",
+    "original_url": "https://www.techtunes.io/sci-tech/tune-id/294229",
+    "markdown_path": "articles/techtunes/bangla/2014/sci-tech-294229.md"
+  },
+  {
     "archive_id": "techtunes-292630",
     "tune_id": 292630,
     "title": "সফটওয়্যার ডেভেলপমেন্ট ইন C শার্প (C# )- [পর্ব-০২] :: নবীনদের জন্য  -২",
@@ -233996,6 +234134,29 @@
     "markdown_path": "articles/techtunes/bangla/2013/graphics-designing-199576.md"
   },
   {
+    "archive_id": "techtunes-198209",
+    "tune_id": 198209,
+    "title": "গেমস জোন [পর্ব-৫৯] :: The King of Fighters 2006 (3D/PS2/1.40GB)",
+    "slug": "games-198209",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2013-04-01T15:49:00+00:00",
+    "modified_at": "2013-04-02T03:38:00+00:00",
+    "year": "2013",
+    "excerpt": "গেমস জোন গেমস জোন [পর্ব-৮১] :: Chernobyl Commando (মিলিটারী শুটার/২০১৩) গেমস জোন [পর্ব-২৭৯] :: এসো PSP গেমসগুলো এবার পিসি এবং স্মার্টফোনে খেলি! গেমস জোন [পর্ব-৭৪] :: টাইমশিফট (২০০৭/FPS/পেন্টিয়াম ৪) গেমস জোন [পর্ব-৫৬] :: The Witcher II: Assassins of Kings (2011) গেমস জোন [পর্ব...",
+    "author": "ফাহাদ হোসেন",
+    "author_slug": "little-jimmy",
+    "author_url": "https://www.techtunes.io/tuner/little-jimmy",
+    "categories": [
+      "গেমস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/CV.webp",
+    "original_url": "https://www.techtunes.io/games/tune-id/198209",
+    "markdown_path": "articles/techtunes/bangla/2013/games-198209.md"
+  },
+  {
     "archive_id": "techtunes-198154",
     "tune_id": 198154,
     "title": "ওয়েব হোস্ট ম্যানেজার WHM টিউটোরিয়াল [পর্ব-১৩] :: সাপোর্ট এবং শেষ কথা",
@@ -234327,6 +234488,29 @@
     "featured_image": "media/techtunes/Untitled-1-copy_06776757.webp",
     "original_url": "https://www.techtunes.io/adobe-photoshop/tune-id/184031",
     "markdown_path": "articles/techtunes/bangla/2013/adobe-photoshop-184031.md"
+  },
+  {
+    "archive_id": "techtunes-180750",
+    "tune_id": 180750,
+    "title": "গেমস জোন [পর্ব-২৩] :: (প্রিভিউ) Delta Force: Angel Falls",
+    "slug": "games-180750",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2013-01-18T11:08:00+00:00",
+    "modified_at": "2013-03-21T17:40:00+00:00",
+    "year": "2013",
+    "excerpt": "গেমস জোন গেমস জোন [পর্ব-৮১] :: Chernobyl Commando (মিলিটারী শুটার/২০১৩) গেমস জোন [পর্ব-২৭৯] :: এসো PSP গেমসগুলো এবার পিসি এবং স্মার্টফোনে খেলি! গেমস জোন [পর্ব-৭৪] :: টাইমশিফট (২০০৭/FPS/পেন্টিয়াম ৪) গেমস জোন [পর্ব-৫৬] :: The Witcher II: Assassins of Kings (2011) গেমস জোন [পর্ব...",
+    "author": "ফাহাদ হোসেন",
+    "author_slug": "little-jimmy",
+    "author_url": "https://www.techtunes.io/tuner/little-jimmy",
+    "categories": [
+      "গেমস"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Battlfield-4-Screenshot.webp",
+    "original_url": "https://www.techtunes.io/games/tune-id/180750",
+    "markdown_path": "articles/techtunes/bangla/2013/games-180750.md"
   },
   {
     "archive_id": "techtunes-178736",
@@ -236487,6 +236671,29 @@
     "markdown_path": "articles/techtunes/bangla/2010/featured-43766.md"
   },
   {
+    "archive_id": "techtunes-42699",
+    "tune_id": 42699,
+    "title": "এক ডেস্কটপেই ৬ ডেস্কটপের কাজ করুন 3D ডেস্কটপ এখন আপনার হাতের নাগালেই",
+    "slug": "featured-42699",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2010-12-01T13:01:00+00:00",
+    "modified_at": "2021-08-29T05:59:00+00:00",
+    "year": "2010",
+    "excerpt": "সব সময়তো 3D মুভির কথা শুনে এসেছেন। 3D ডেস্কটপের কথা শুনেছেন? যারা লিনাক্সে আছেন তারা হয়তো এর স্বাদ আগেই নিয়েছেন। 3D ডেস্কটপ বলতে মাল্টি ডেস্কটপ বুঝাচ্ছি। অর্থাৎ এক পিসিতেই অনেকগুলা ডেস্কটপ। কি এখনও বুঝতে পারছেন না? তাহলে নিচের ছবিটা দেখেন। তাহলেই সব ক্লিয়ার হয়ে যাবে। এবার নিশ্...",
+    "author": "হাসান যোবায়ের",
+    "author_slug": "hasan-jubair",
+    "author_url": "https://www.techtunes.io/tuner/hasan-jubair",
+    "categories": [
+      "নির্বাচিত"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_c4ca4238a0b923820dcc509a6f75849b-640x360.webp",
+    "original_url": "https://www.techtunes.io/featured/tune-id/42699",
+    "markdown_path": "articles/techtunes/bangla/2010/featured-42699.md"
+  },
+  {
     "archive_id": "techtunes-39614",
     "tune_id": 39614,
     "title": "ভীন্য গ্রহের প্রাণী এলিয়েন এদের সম্পর্কে আমরা কতটুকো জানি, আসুন জানি এলিয়েন কি?",
@@ -237331,6 +237538,52 @@
     "featured_image": "https://www.techtunes.io/uploads/images/tunimages/2008/08/drop-clock02.jpg",
     "original_url": "https://www.techtunes.io/featured/tune-id/695",
     "markdown_path": "articles/techtunes/bangla/2008/featured-695.md"
+  },
+  {
+    "archive_id": "techtunes-668",
+    "tune_id": 668,
+    "title": "ওয়েব সাইট তৈরী করার অতি প্রয়োজনীয় ৩০ টি টুলস",
+    "slug": "featured-668",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2008-07-30T07:18:00+00:00",
+    "modified_at": "2017-12-12T04:18:00+00:00",
+    "year": "2008",
+    "excerpt": "নিচে আলোচিত ৩০টি প্রয়োজনীয় টুলস দ্বারা আপনি জানতে পারবেন কিভাবে ওয়েব পেজ তৈরী করতে হয়, এর জন্য কি কি টুলস লাগবে, কোথায় সেগুলো পাবেন,কিভাবে আপলোড করতে হয়,ম্যানেজ করার টুলস,জনপ্রিয়তার মাপকাঠি এবং সার্চ ইন্জিনে কিভাবে নিবন্ধন করতে হয় ইত্যাদি।যারা ওয়েব পেজ নিয়ে কাজ করতে চান তাদের ...",
+    "author": "diganto",
+    "author_slug": "diganto",
+    "author_url": "https://www.techtunes.io/tuner/diganto",
+    "categories": [
+      "ওয়েব ডেভেলপমেন্ট"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/Tools-to-help-you-Kick-Start-your-Web-Development-Career-640x360.webp",
+    "original_url": "https://www.techtunes.io/featured/tune-id/668",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-668.md"
+  },
+  {
+    "archive_id": "techtunes-644",
+    "tune_id": 644,
+    "title": "চুপিসারে কি ঘটছে আপনার হার্ডডিস্কে?",
+    "slug": "featured-644",
+    "source": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "language": "bn",
+    "published_at": "2008-07-28T18:54:00+00:00",
+    "modified_at": "2018-02-17T11:07:00+00:00",
+    "year": "2008",
+    "excerpt": "আমরা সাধারনত পিসি তে যখন কোন কাজ করে থাকি তখন হার্ডডিস্ক একটু সাউন্ড করে থাকে এবং লেড ফ্ল্যাশলাইট অনবরত জ্বলতে নিভতে থাকে। এটা খুবই সাধারন এবং আমাদের সবার কাছে পরিচিত একটি ব্যাপার। কিন্তু মাঝে মাঝে কম্পিউটারে কোন কাজ না করলেও হার্ডডিস্কে অনেক আওয়াজ হতে থাকে এবং অনবরত পাগলের মত...",
+    "author": "দুঃসাহসী টিনটিন",
+    "author_slug": "sohanboy",
+    "author_url": "https://www.techtunes.io/tuner/sohanboy",
+    "categories": [
+      "ডাউনলোড"
+    ],
+    "tags": [],
+    "featured_image": "media/techtunes/techtunes_3b5db135dd06df9bc8c7c994976d5023-640x360.webp",
+    "original_url": "https://www.techtunes.io/featured/tune-id/644",
+    "markdown_path": "articles/techtunes/bangla/2008/featured-644.md"
   },
   {
     "archive_id": "techtunes-624",
