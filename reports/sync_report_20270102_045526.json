@@ -1,0 +1,16 @@
+[
+  {
+    "source_key": "techtunes",
+    "source_name": "টেকটিউনস (Techtunes)",
+    "mode": "incremental",
+    "status": "success",
+    "posts_created": 0,
+    "posts_updated": 0,
+    "posts_unchanged": 0,
+    "media_downloaded": 0,
+    "errors_count": 0,
+    "error_details": [],
+    "started_at": "2027-01-02T04:55:13.829554+00:00",
+    "finished_at": "2027-01-02T04:55:24.976368+00:00"
+  }
+]
